@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <div class="Register">
+
+        <div class="perfume-icon"></div>
+        <h1>Register</h1>
+        <p class="subtitle">Create your account and discover our perfumes</p>
+
+        <hr>
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="name@email.com" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Your password" required>
+
+            <label for="perfume">Favorite perfume:</label>
+            <select id="perfume" required>
+                <option value="">Choose your perfume:</option>
+                <option>Channel</option>
+                <option>Dior</option>
+                <option>Yves Saint Laurent</option>
+                <option>Gucci</option>
+                <option>Prada</option>
+            </select>
+
+            <label>Gender:</label>
+            <div class="gender">
+                <label>
+                    <input type="radio" name="gender" value="female">
+                    Female
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="male">
+                    Male
+                </label>
+            </div>
+
+            <div class="checkbox">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">
+                    I agree to the <a href="#">Terms and  Conditions</a>
+                </label>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
