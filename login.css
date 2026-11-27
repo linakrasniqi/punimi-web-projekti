@@ -70,7 +70,6 @@ body::after {
   z-index: 0;
 }
 
-/* Kapaku i artë i shishes së parfumit + spërkatja */
 .perfume-login-wrapper::after {
   content: "";
   position: absolute;
@@ -87,7 +86,6 @@ body::after {
   z-index: 0;
 }
 
-/* Kartela e bardhë në të djathtë */
 .login-card {
   position: relative;
   z-index: 1;
