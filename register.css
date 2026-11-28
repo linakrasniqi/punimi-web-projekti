@@ -1,99 +1,105 @@
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    min-height: 100vh;
-    display: flex;
-    justify-content:flex-start;
-    align-items: center;
-    padding: 40px 15px;
-    background-image: url(https://media.istockphoto.com/id/1491165707/photo/a-stylish-bottle-of-perfume-stands-on-a-white-podium-in-the-form-of-an-arch-and-small-pink.jpg?s=612x612&w=0&k=20&c=v6zC8nXilems8n7VEqhr_LvcAxMnNdQjgeAu_EdPlR4=);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-size: cover;
-    padding-left: 140px;
-    min-height: 100vh;
-    margin: 0;
-}
-    
-h1{
-    text-align: center;
-    font-size: 45px;
-    margin-bottom: 10px;
-}
-.subtitle{
-    text-align: center;
-    font-size: 20px;
-    margin-bottom: 25px;
-}
-hr{
-    border: none;
-    border-top: 2px solid palevioletred;
-    margin-bottom: 20px;
-}
-form > label{
-    display: block;
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 9px;
-}
-form > input,
-form select {
-    width: 350px;
-    padding: 14px 18px;
-    border: 2px solid  rgb(216, 107, 125);
-    border-radius: 5px;
-    font-size: 16px;
-    margin-bottom: 18px;
-    background-color: transparent;
-    max-width: 350px;
-    cursor: pointer;
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
 }
 
-input:focus{
-    display: flex;
-    align-items: center;
-    gap: 10;
-    font-size: 20px;
-}
-.gender input{
-    width: 20px;
-    height: 20px;
-    accent-color:rgb(204, 93, 111);
-    margin-bottom: 20px;
 
+body {
+min-height:100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 24px;
+background: radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.55), transparent 32%),
+ linear-gradient(135deg, #f8e4dd 0%, #f1cfc4 52%, #e6b8aa 100%);
 }
-.gender-options{
-    display: flex;
-    text-align: center;
-    margin-bottom: 20px;
-    
-}
-.checkbox label{
-    font-size: 15px;
 
+
+.Register {
+ width: 100%;
+ max-width: 960px;
+ display: grid;
+ grid-template-columns: 0.9fr 1.15fr;
+ align-items: center;
+ border-radius: 22px;
+ background: linear-gradient(145deg, #d79a87 0%, #be7b67 100%);
+ box-shadow: 0 22px 48px rgba(88, 46, 36, 0.18);
+ padding: 22px;
+  gap: 20px;
 }
-.checkbox a{
-    color:blue;
-    text-decoration: underline;
+
+.brand-panel{
+ padding: 24px 20px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ color: pink;
+ gap: 28px;
 }
-button{
-    width: 100%;
-    padding: 15px;
-    border: none;
-    border-radius: 10px;
-    background-color:rgb(221, 65, 91);
-    color: whitesmoke;
-    font-size: 20px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 25px;
+
+.brand-text h1{
+font-size: 1.8rem;
+font-weight: 600;
+letter-spacing: 2px;
+text-transform: uppercase;
+margin-bottom: 5px;
 }
-button:hover{
-    background-color: rgb(163, 18, 42);
+.brand-subtitle{
+font-size: 0.75rem;
+letter-spacing: 1.8px;
+text-transform:uppercase;
+opacity: 0.92;
 }
+
+.perfume-bottle{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+
+.bottle-cap{
+ width:30px;
+ height: 16px;
+ border-radius: 5px 5 px 2px 2px;
+ background: linear-gradient(180deg, #e7c25c 0%, #b58722 100%);
+ box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
+}
+
+.bottle-neck{
+  width: 18px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.bottle-body {
+  width: 112px;
+  height: 128px;
+  border-radius: 16px;
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.36), rgba(255, 255, 255, 0.16));
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(5px);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.5),
+ 0 12px 24px rgba(70, 35, 26, 0.14);
+}
+
+#registerForm{
+  width: 100%;
+  background-color: #d79a87;
+  border-radius: 16px;
+  padding: 26px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  box-shadow: 0 10px 26px rgba(75, 40, 31, 0.12);
+}
+
+#registerForm > label{
+ font-size: 0.82rem;
+ font-weight: 600;
+ color: #be7b67;
+ margin-top: 2px;
+}
+
