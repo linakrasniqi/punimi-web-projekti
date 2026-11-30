@@ -12,7 +12,7 @@ justify-content: center;
 align-items: center;
 padding: 24px;
 background: radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.55), transparent 32%),
- linear-gradient(135deg, #f6e2dc 0%, #ecc9be 52%, #dfb4a8 100%);
+ linear-gradient(135deg, #f6e2dc 0%, #ecc9be 52%, #f7cfde 100%);
 }
 
 
@@ -23,7 +23,7 @@ background: radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.55), transp
  grid-template-columns: 0.9fr 1.15fr;
  align-items: center;
  border-radius: 22px;
- background: linear-gradient(145deg, #d69882 0%, #c48472,#b5929d 100%);
+ background: linear-gradient(145deg, #d69882 0%, #f1b08a,#b5929d 100%);
  box-shadow: 0 22px 48px rgba(88, 46, 36, 0.2);
  padding: 22px;
   gap: 20px;
@@ -41,14 +41,14 @@ background: radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.55), transp
 }
 
 .brand-text h1{
-font-size: 1.8rem;
+font-size: 35px;
 font-weight: 600;
 letter-spacing: 2px;
 text-transform: uppercase;
-margin-bottom: 5px;
+margin-bottom: 10px;
 }
 .brand-subtitle{
-font-size: 0.75rem;
+font-size: 15px;
 letter-spacing: 1.8px;
 text-transform:uppercase;
 opacity: 0.92;
@@ -61,23 +61,23 @@ opacity: 0.92;
 }
 
 .bottle-cap{
- width:30px;
- height: 16px;
+ width:55px;
+ height: 32px;
  border-radius: 5px 5 px 2px 2px;
  background: linear-gradient(180deg, #e7c25c 0%, #b58722 100%);
  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
 }
 
 .bottle-neck{
-  width: 18px;
-  height: 10px;
+  width: 34px;
+  height: 20px;
   background: rgba(255, 255, 255, 0.45);
 }
 
 .bottle-body {
-  width: 112px;
-  height: 128px;
-  border-radius: 16px;
+  width: 170px;
+  height: 210px;
+  border-radius: 28px;
   background: linear-gradient(150deg, rgba(255, 255, 255, 0.36), rgba(255, 255, 255, 0.16));
   border: 1px solid rgba(255, 255, 255, 0.45);
   backdrop-filter: blur(5px);
@@ -142,7 +142,7 @@ opacity: 0.92;
   cursor: pointer;
 }
 .gender input[type="radio"]{
-  accent-color: #a86e5b;
+  accent-color:rgb(235, 144, 159);
   cursor: pointer;
 }
 .checkbox{
@@ -152,7 +152,7 @@ opacity: 0.92;
   margin-top: 10px;
 }
 .checkbox input[type="checkbox"]{
-  accent-color: #a86e5b;
+  accent-color: rgb(233, 166, 177);
   cursor: pointer;
   width: 18px;
   height: 18px;
@@ -163,13 +163,13 @@ opacity: 0.92;
   cursor: pointer;
 }
 .checkbox a{
-  color: #8f5948;
+  color:rgb(224, 188, 110);
   text-decoration:underline;
   font-weight: 600;
 }
 .checkbox a:hover{
   text-decoration: underline;
-  color: #6f4133;
+  color:rgb(238, 169, 141);
 }
 #registerForm button[type="submit"]{
   margin-top: 10px;
@@ -179,7 +179,7 @@ opacity: 0.92;
   padding: 12px 18px;
   border: none;
   border-radius: 10px;
-  background-color: #a86e56;
+  background-color: rgb(236, 173, 136);
   color: #ffffff;
   font-size: 1rem;
   font-weight: 600;
@@ -187,7 +187,7 @@ opacity: 0.92;
   transition: background-color 0.2s ease, transform 0.1s ease;
 }
 #registerForm button[type="submit"]:hover{
-  background-color: #8f5948;
+  background-color: rgb(224, 154, 107);
 }
 #registerForm button[type="submit"]:active{
   transform: scale(0.99);
