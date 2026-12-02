@@ -4,147 +4,170 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Perfumes</title>
+    <link rel="stylesheet" href="perfume.css">
 </head>
 <body>
-    <header>
-        <div>
-            <span>Welcome to our online store</span>
-            <span>
-                <a href="#">English(USD)</a>
-                <a href="#">Login or Register</a>
-            </span>
+   <header>
+    <div class="top-bar">
+        <div class="top-bar">
+    <div class="container top-bar-flex">
+        <span class="welcome-text">Welcome to our online store</span>
+        <div class="top-right-links">
+            <a href="#">English(USD)</a>
+            <span>|</span>
+           <p class="cart">🛍️</p>
+           <p class="profil">👤</p>
+           <p class="cart shop">🛒</p>
         </div>
+    </div>
+</div>
+    </div>
 
-        <div>
+        <div class="middle-header">
+            <div class="contanier middle-header-flex">
+                <div class="search-box">
             <input type="text" placeholder="Search here">
             <button type="button">Search</button>
+            </div>
             <h1>AROMA STORE</h1>
-            <a href="#">CART (0)</a>
+            <a href="#" class="cart-link">CART (0)</a>
+        </div>
         </div>
 
-        <nav>
+        <nav class="main-nav">
             <ul>
-              <li><a href="#">Home</a></li>
-              <li><a href="#">Register</a></li>
-              <li><a href="#">Login</a></li>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="register.html">Register</a></li>
+              <li><a href="login.html">Login</a></li>
               <li><a href="#">About</a></li>
             </ul>
         </nav>
     </header>
     <main>
-        <section>
+        <section class="hero-selection">
+            <div class="contanier hero-flex">
             <img src="https://hrd-live.cdn.scayle.cloud/images/a7e46e2e151433e333626b167302323e.jpg?brightness=1&width=922&height=1230&quality=75&bg=ffffff" alt="">
-            <p>SALE UP TO 40% OFF</p>
+            <div class="hero-text">
+            <p class="accent-text">SALE UP TO 40% OFF</p>
             <h2>Limited Time.Be Quick</h2>
-            <p>New Price:<strong>100 €</strong></p>
-            <a href="#">SHOP NOW</a>
+            <p class="hero-price">New Price:<strong>100 €</strong></p>
+            <a href="#" class="btn-underline">SHOP NOW</a>
+            </div>
+            </div>
         </section>
 
-            <section>
-                <div>
-                    <p>HURRY UP</p>
+            <section class="promo-section contanier">
+                <div class="promo-card">
+                <div class="promo-info">
+                    <p class="accent-text">HURRY UP</p>
                     <h3>Big Sale To 20%</h3>
-                    <p>USE PROMO CODE:<strong>AROMA</strong></p>
-                    <a href="#">ShOP NOW</a>
+                    <p class="promo-code">USE PROMO CODE:<strong>AROMA</strong></p>
+                    <a href="#" class="btn-underline">SHOP NOW</a>
+                </div>
                     <img src="https://cdn.media.amplience.net/i/frasersdev/75696869_o_a4?fmt=auto&upscale=true&w=992&h=992&v=20260722140639&sm=scaleFit&$h-ttl$ "alt="">
                 </div>
 
-            <div>
-                <p>SALE UP TO 30% OFF</p>
+            <div class="promo-card">
+                <div class="promo-info">
+                <p class="accent-text">SALE UP TO 30% OFF</p>
                 <h3>Get Dailt Update</h3>
-                <p>USE PROMO CODE:<strong>AROMA</strong></p>
-                <a href="#">SHOP NOW</a>
+                <p class="promo-code">USE PROMO CODE:<strong>AROMA</strong></p>
+                <a href="#" class="btn-underline">SHOP NOW</a>
+                </div>
                 <img src="https://escentual.com/cdn/shop/articles/best-parfums-for-men_6e9687ed-78e4-4002-bf4b-873544d4e222.jpg?v=1740586108" alt="">
             </div>
         </section>
          
-        <selection>
-            <h2>New Arrivals</h2>
-            <div>
-                <div>
-                    <span>New</span>
+        <selection class="arrivals-selection contanier">
+            <h2 class="section-title">New Arrivals</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <span class="badge-new">New</span>
                     <img src="https://n.nordstrommedia.com/it/e873c00a-99ff-499a-8333-31794208de3b.jpeg" alt="Chanel Perfume">
-                    <h4>Chanel Perfume</h4>
-                    <p>★★★★★</p>
-                    <p><del>100€</del><strong>90€</strong></p>
+                    <h4>Chanel Perfume Women</h4>
+                    <p class="stars">★★★★★</p>
+                    <p class="price"><del>100€</del><strong>90€</strong></p>
                 </div>
-             <div>
-                <span>New</span>
+             <div class="product-card">
+                <span class="badge-new">New</span>
                     <img src="https://www.prada-beauty.com/dw/image/v2/AAFM_PRD/on/demandware.static/-/Sites-prada-master-catalog/default/dw27cf9312/images/pdp/Womens%20-%20Packshots%20-2027/Paradoxe/MPL01610%20-%20Paradoxe%20EDP/Paradoxe_EDP_Packshot_90ml.webp?sw=1176&sh=1176&sm=cut&sfrm=jpg&q=70" alt="Prada Perfume">
-                    <h4>Prada Perfume</h4>
-                    <p>★★★★☆</p>
-                    <p><del>130€</del><strong>110€</strong></p>
+                    <h4>Prada Perfume Women</h4>
+                    <p class="stars">★★★★☆</p>
+                    <p class="price"><del>130€</del><strong>110€</strong></p>
              </div>
-               <div>
-                <span>New</span>
+               <div class="product-card">
+                <span class="badge-new">New</span>
                     <img src="https://m.media-amazon.com/images/I/61zW7F0icpL._SX466_.jpg" alt="Dior Perfume">
-                    <h4>Dior Perfume</h4>
-                    <p>★★★☆☆</p>
-                    <p><del>120€</del><strong>90€</strong></p>
+                    <h4>Dior Perfume Women</h4>
+                    <p class="stars">★★★☆☆</p>
+                    <p class="price"><del>120€</del><strong>90€</strong></p>
              </div>
 
-             <div>
-                <span>New</span>
+             <div class="product-card">
+                <span class="badge-new">New</span>
                     <img src="https://n.nordstrommedia.com/it/2294eb03-c292-43a8-addb-1d143eced8dc.jpeg?h=368&w=240&dpr=2" alt="Yves Saint Laurent Perfume">
-                    <h4>Yves Saint Laurent Perfume</h4>
-                    <p>★★★★★</p>
-                    <p><del>150€</del><strong>135€</strong></p>
+                    <h4>Yves Saint Laurent Perfume Women</h4>
+                    <p class="stars">★★★★★</p>
+                    <p class="price"><del>150€</del><strong>135€</strong></p>
              </div>
-               <div>
-                <span>New</span>
-                    <img src="" alt="Gucci Perfume">
-                    <h4>Gucci Perfume</h4>
-                    <p>★★★★★</p>
-                    <p><del>150€</del><strong>135€</strong></p>
+               <div class="product-card">
+                <span class="badge-new">New</span>
+                    <img src="https://cdn.media.amplience.net/i/frasersdev/75255469_o_a5?fmt=auto&upscale=true&w=450&h=450&v=20260930160020&sm=scaleFit&$h-ttl$" alt="Gucci Perfume">
+                    <h4>Gucci Perfume Man</h4>
+                    <p class="stars">★★★★★</p>
+                    <p class="price"><del>150€</del><strong>135€</strong></p>
              </div>
 
-               <div>
-                <span>New</span>
+               <div class="product-card">
+                <span class="badge-new">New</span>
                     <img src="https://static3.sabinacdn.com/77888/bleu-de-chanel-parfum-vaporizer.jpg" alt="Chanel Perfume">
-                    <h4>Chanel Perfume</h4>
-                    <p>★★★★★</p>
-                    <p><del>115€</del><strong>100€</strong></p>
+                    <h4>Chanel Perfume Man</h4>
+                    <p class="stars">★★★★★</p>
+                    <p class="price"><del>115€</del><strong>100€</strong></p>
              </div>
-              <div>
-                <span>New</span>
+              <div class="product-card">
+                <span class="badge-new">New</span>
                     <img src="https://hrd-live.cdn.scayle.cloud/images/1b5d7c92d9cc88b16abfdd8daf6220d8.jpg?brightness=1&width=922&height=1230&quality=75&bg=ffffff" alt="Prada Perfume">
-                    <h4>Prada Perfume</h4>
-                    <p>★★★★★</p>
-                    <p><del>160€</del><strong>120€</strong></p>
+                    <h4>Prada Perfume Man</h4>
+                    <p class="stars">★★★★★</p>
+                    <p class="price"><del>160€</del><strong>120€</strong></p>
              </div>
-              <div>
-                <span>New</span>
+              <div class="product-card">
+                <span class="badge-new">New</span>
                     <img src="https://media.ulta.com/i/ulta/2631676cm_alt07?w=800&h=800&fmt=auto" alt="Dior Perfume">
                     <h4>Dior Perfume</h4>
-                    <p>★★★★☆</p>
-                    <p><del>150€</del><strong>110€</strong></p>
+                    <p class="stars">★★★★☆</p>
+                    <p class="price"><del>150€</del><strong>110€</strong></p>
              </div>
-               <div>
-                <span>New</span>
+               <div class="product-card">
+                <span class="badge-new">New</span>
                     <img src="https://n.nordstrommedia.com/it/de0b0a97-649c-4497-a0f0-5a1ae90db358.jpeg?w=780&h=1170&crop=pad" alt=" Yves Saint Laurent Perfume">
-                    <h4>Yves Saint Laurent Perfume</h4>
-                    <p>★★★☆☆</p>
-                    <p><del>150€</del><strong>110€</strong></p>
+                    <h4>Yves Saint Laurent Perfume Man</h4>
+                    <p class="stars">★★★☆☆</p>
+                    <p class="price"><del>150€</del><strong>110€</strong></p>
              </div>
             </div>
         </selection>
-        <selection>
+        <selection class="collection-selection">
+            <div class="contanier collection-flex">
             <img src="https://www.giftexpress.com/media/magefan_blog/5-Luxury-Perfumes-That-Make-You-Feel-Like-the-Main-Character.jpg" alt="Perfume Collection">
-            <p>STYLE YOUR CHARM</p>
+            <div class="collection-text">
+            <p class="collection-text">STYLE YOUR CHARM</p>
             <h2>Collection Sale 15% Off</h2>
-            <p>Start From Dec 1 To Dec 31</p>
-            <a href="#">SHOP NOW</a>
+            <p class="collection-dates">Start From Dec 1 To Dec 31</p>
+            <a href="#" class="btn-underline">SHOP NOW</a>
+            </div>
+            </div>
         </selection>
     </main>
 
-        <footer>
-            <div>
+        <footer class="footer-bar">
+            <div class="contanier footer-brand">
                 <h3>AROMA STORE</h3>
                 <p>Luxury fragrances crafted for everyday elegance</p>
             </div>
-                </form>
-                <footer class="footer-bar">
-            <div class="footer-bar-content">
+        
+            <div class=" contanier footer-bar-content">
             <div class="footer-info">
                 <span class="footer-item">
                     <i class="fa-solid fa-location-dot"></i>
@@ -167,7 +190,7 @@
 
                 </div>
             </div>
-            <p> &copy;2026 AROMA STORE Perfume Store. All Rights Reserved. </p>
+            <p class="copyright"> &copy;2026 AROMA STORE Perfume Store. All Rights Reserved. </p>
         </footer>
     
     
