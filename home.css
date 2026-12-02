@@ -14,7 +14,7 @@ body {
 
 
 .ikonat{
-    background-color:rgb(236, 129, 175);
+    background-color:rgb(233, 184, 149);
     color: #ffffff;
     text-align: center;
     font-size: 11px;
@@ -47,21 +47,21 @@ header {
 
 .navigimi a {
     text-decoration: none;
-    color: rgb(216, 93, 146);
+    color: rgb(233, 184, 149);
     font-size: 14px;
     transition: color 0.2s;
     font-size: 20px;
 }
 
 .navigimi a:hover {
-    color:rgb(193, 90, 133);
+    color:rgb(143, 81, 37);
 }
 
 .nav-icons {
     display: flex;
     gap: 20px;
     font-size: 15px;
-    color: rgb(235, 144, 159);
+    color:rgb(233, 184, 149) ;
     align-items: center;
 }
 
@@ -85,7 +85,7 @@ header {
     font-size: 20px;
     text-transform: uppercase;
     letter-spacing: 2px;
-    color:rgb(152, 44, 84);
+    color:rgb(243, 161, 103);
     margin-bottom: 20px;
 }
 
@@ -103,7 +103,7 @@ header {
 
 .hero-pershkrimi {
     font-size: 15px;
-    color: rgb(221, 120, 163);
+    color:rgb(208, 145, 101);
     margin-bottom: 35px;
     line-height: 1.6;
 }
@@ -116,7 +116,7 @@ header {
 }
 
 .butoni {
-    background-color:rgb(236, 129, 175);
+    background-color:rgb(233, 184, 149);
     color: #ffffff;
     padding: 15px 30px;
     text-decoration: none;
@@ -128,7 +128,7 @@ header {
 }
 
 .butoni:hover {
-    background-color:rgb(211, 71, 129);
+    background-color:rgb(227, 135, 70);
 }
 
 
@@ -166,8 +166,8 @@ header {
 
 .footer-bar {
     width: 100%;
-    background-color: #eb72a8; 
-    color: pink;
+    background-color:rgb(233, 184, 149);
+    color: rgb(190, 127, 82);
     padding: 22px 6%;
     margin-top: 60px;
     box-sizing: border-box;
@@ -203,7 +203,7 @@ header {
 }
 
 a.footer-item:hover {
-    color: #ffffff;
+    color: #b95d27;
     text-decoration: underline;
 }
 
@@ -217,8 +217,8 @@ a.footer-item:hover {
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background-color: #ff85b8; 
-    color: #3d1c2b; 
+    background-color:rgb(205, 164, 134); 
+    color: black; 
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -228,7 +228,7 @@ a.footer-item:hover {
 }
 
 .footer-socials a:hover {
-    background-color: #f18fba;
+    background-color: rgb(184, 100, 39);
     transform: translateY(-2px);
 }
 
