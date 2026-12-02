@@ -27,7 +27,7 @@ margin: 0 auto;
 padding: 0 35px;
 }
 
-/* ================= HEADER ================= */
+
 .top-bar {
 background-color: #f7efe2;
 border-bottom: none;
@@ -174,7 +174,7 @@ letter-spacing: 1px;
 color: #a87b45;
 }
 
-/* ================= MAIN ================= */
+
 .accent-text {
 color: #a67c4e;
 font-size: 12px;
@@ -267,7 +267,6 @@ font-size: 15px;
 margin-top: 18px;
 }
 
-/* Promo Banners */
 .promo-section {
 display: grid;
 grid-template-columns: repeat(2, 1fr);
@@ -310,7 +309,7 @@ object-fit: cover;
 border-radius: 4px;
 }
 
-/* New Arrivals */
+
 .arrivals-section {
 margin-bottom: 65px;
 }
@@ -397,7 +396,6 @@ margin-right: 6px;
 font-weight: 400;
 }
 
-/* Bottom Collection Banner */
 .collection-section {
 background-color: #faf4ea;
 padding: 50px 0;
@@ -431,7 +429,7 @@ color: #7c5c3e;
 font-weight: 500;
 }
 
-/* ================= FOOTER ================= */
+
 .footer-bar {
 background-color: #fbf7f0;
 border-top: 1px solid #eadcc7;
@@ -518,7 +516,6 @@ color: #7c5c3e;
 margin-top: 22px;
 }
 
-/* Responsive */
 @media (max-width: 900px) {
 .products-grid {
 grid-template-columns: repeat(2, 1fr);
