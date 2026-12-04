@@ -77,4 +77,5 @@ document.addEventListener("DOMContentLoaded",() => {
             image:"https://www.giftexpress.com/media/magefan_blog/5-Luxury-Perfumes-That-Make-You-Feel-Like-the-Main-Character.jpg"
     },
 
-     
+    ];
+  });
