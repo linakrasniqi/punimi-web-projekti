@@ -1,48 +1,330 @@
-*{
+* {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
-body{
-    background-color: #f9e8dc;
-    color: #382116;
-    font-family: Arial,sans-serif;
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f4e6d8;
+    color: #3b2618;
+    line-height: 1.6;
 }
-header{
-    background-color: #fff2e8;
-    padding: 18px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center
-}
-header h2{
-    font-family: Georgia,serif;
-    font-size: 25px;
-    
-}
-nav a{
-    text-decoration: none;
-    color: #382116;
-    font-size: 14px;
-    font-weight: bold;
-    margin: 0 12px;
-}
-nav a:hover{
-    color: #b16b38;
-}
-hr{
+
+hr {
     display: none;
 }
-.hero {
-    min-height:270px;
-    padding: 45px 7%;
+
+.site-header {
+    background-color: #f8ede2;
+    border-bottom: 1px solid #e2cbb5;
+    padding: 16px 40px;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    background:
-    linear-gradient(rgba(245,215,195,0.85), rgba(245,215,195,0.25)),
-    url("https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1600&q=85");
-    background-size: cover;
-    background-position: center
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }
-.he
+
+.site-header h2 {
+    font-size: 1.5rem;
+    color: #4a2e1b;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+    color: transparent;
+}
+
+.main-nav a {
+    color: #3b2618;
+    text-decoration: none;
+    padding-bottom: 4px;
+}
+
+.main-nav a:hover {
+    color: #8b5a2b;
+}
+
+.main-nav a[href="about.html"] {
+    border-bottom: 2px solid #8b5a2b;
+    font-weight: bold;
+}
+
+.about-hero {
+    background: linear-gradient(
+            90deg,
+            rgba(244, 230, 216, 0.93) 0%,
+            rgba(244, 230, 216, 0.7) 55%,
+            rgba(244, 230, 216, 0.3) 100%
+        ),
+        url("https://www.perfumelounge.eu/_next/image?url=https%3A%2F%2Fmedia.perfumelounge.eu%2Ffile%2Fperfumelounge%2Fperfumelounge%2Foriginal_images%2Fperfumelounge-ma-store-details-22.jpg&w=3840&q=75")
+            center / cover no-repeat;
+    padding: 70px 40px;
+    border-bottom: 1px solid #dec4ab;
+}
+
+.about-hero h1,
+.about-hero h3,
+.about-hero p {
+    max-width: 1160px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-hero h1 {
+    font-size: 3rem;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.about-hero h3 {
+    font-size: 1.4rem;
+    font-weight: normal;
+    margin-bottom: 14px;
+    color: #4b3120;
+}
+
+.about-hero p {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.story-selection {
+    max-width: 1160px;
+    margin: 56px auto;
+    padding: 0 24px 56px 24px;
+    border-bottom: 1px solid #dcc1a7;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 14px 40px;
+    align-items: center;
+}
+
+.story-selection h2 {
+    grid-column: 1;
+    font-size: 2.1rem;
+    font-weight: normal;
+    margin-bottom: 6px;
+}
+
+.story-selection p {
+    grid-column: 1;
+    font-family: Arial, sans-serif;
+    font-size: 0.98rem;
+}
+
+.story-selection p:last-of-type {
+    font-family: Georgia, serif;
+    font-size: 1.25rem;
+    margin-top: 6px;
+}
+
+.story-image {
+    display: none;
+}
+
+.story-selection img {
+    grid-column: 2;
+    grid-row: 1 / span 6;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 14px;
+    display: block;
+    box-shadow: 0 8px 24px rgba(59, 38, 24, 0.12);
+}
+
+.why-chose {
+    max-width: 1160px;
+    margin: 0 auto 56px auto;
+    padding: 0 24px 56px 24px;
+    border-bottom: 1px solid #dcc1a7;
+}
+
+.why-chose h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: normal;
+    margin-bottom: 32px;
+}
+
+.features-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    text-align: center;
+}
+
+.features-list li {
+    padding: 16px;
+    border-right: 1px solid #dcc1a7;
+    font-family: Arial, sans-serif;
+    font-size: 0.92rem;
+    color: #5a3e2b;
+}
+
+.features-list li:last-child {
+    border-right: none;
+}
+
+.features-list li strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 1.05rem;
+    color: #3b2618;
+    margin-bottom: 6px;
+}
+.features-list li strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 1.05rem;
+    color: #3b2618;
+    margin-bottom: 6px;
+}
+
+.features-list li::before {
+    display: block;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.features-list li:nth-child(1)::before {
+    content: "💎";
+}
+
+.features-list li:nth-child(2)::before {
+    content: "🤍";
+}
+
+.features-list li:nth-child(3)::before {
+    content: "🎁";
+}
+
+.features-list li:nth-child(4)::before {
+    content: "⭐";
+}
+
+.visit-store {
+    max-width: 1160px;
+    margin: 0 auto 64px auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+}
+.visit-store {
+    max-width: 1160px;
+    margin: 0 auto 64px auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.visit-store br {
+    display: none;
+}
+
+.store-details h2 {
+    font-size: 2rem;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.store-details p {
+    font-family: Arial, sans-serif;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.store-details p:first-of-type {
+    margin-bottom: 20px;
+}
+
+.store-details a {
+    display: inline-block;
+    margin-top: 12px;
+    background-color: #6f4726;
+    color: #fff8f0;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 0.92rem;
+}
+
+.store-details a::after {
+    content: " →";
+}
+
+.store-details a:hover {
+    background-color: #56351a;
+}
+
+.store-map iframe {
+    width: 100%;
+    height: 360px;
+    border-radius: 14px;
+    display: block;
+    box-shadow: 0 8px 24px rgba(59, 38, 24, 0.12);
+}
+
+.store-footer {
+    background: linear-gradient(
+            90deg,
+            rgba(36, 20, 11, 0.88) 0%,
+            rgba(74, 44, 24, 0.78) 50%,
+            rgba(36, 20, 11, 0.9) 100%
+        ),
+        url("https://www.perfumelounge.eu/_next/image?url=https%3A%2F%2Fmedia.perfumelounge.eu%2Ffile%2Fperfumelounge%2Fperfumelounge%2Foriginal_images%2Fperfumelounge-ma-store-details-22.jpg&w=3840&q=75")
+            center 85% / cover no-repeat;
+    color: #f8ede2;
+    text-align: center;
+    padding: 44px 24px;
+    border-top: 1px solid #d5b99e;
+}
+
+.store-footer h2 {
+    font-size: 2rem;
+    font-weight: normal;
+    margin-bottom: 6px;
+}
+
+.store-footer p {
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+    color: #ead6c3;
+}
+
+.shop-now-btn {
+    display: inline-block;
+    border: 1px solid #e6cdb5;
+    background-color: rgba(36, 20, 11, 0.55);
+    color: #fff8f0;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 0.92rem;
+}
+
+.shop-now-btn::after {
+    content: " →";
+}
+
+.shop-now-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+@media (max-width: 900px) {
+    .visit-store {
+        grid-template-columns: 1fr;
+    }
+}
